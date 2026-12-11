@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import type { Project } from "@/lib/site";
 
 export function ProjectRow({
@@ -38,11 +39,17 @@ export function ProjectRow({
   }
 
   return (
-    <article className="group grid gap-x-6 gap-y-2 border-t py-8 md:grid-cols-12 md:items-baseline">
+    <Link
+      to="/projects"
+      className="group grid gap-x-6 gap-y-2 border-t py-8 md:grid-cols-12 md:items-baseline"
+    >
       <p className="eyebrow text-accent md:col-span-1">{number}</p>
       <div className="md:col-span-7">
         <h3 className="headline text-3xl transition-colors group-hover:text-accent sm:text-4xl">
           {project.title}
+          <span className="ml-3 inline-block text-2xl text-muted-foreground transition-all duration-300 group-hover:translate-x-2 group-hover:text-accent">
+            →
+          </span>
         </h3>
         <p className="mt-3 max-w-xl text-muted-foreground">{project.summary}</p>
       </div>
@@ -50,6 +57,6 @@ export function ProjectRow({
         {project.label && <span className="text-foreground">{project.label} — </span>}
         {project.stack.join(" / ")}
       </p>
-    </article>
+    </Link>
   );
 }
