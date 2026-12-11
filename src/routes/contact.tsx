@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { site } from "@/lib/site";
+import { CopyEmail } from "@/components/CopyEmail";
 
 const description = `Contact ${site.name} about software engineering roles, by email, LinkedIn or GitHub.`;
 
@@ -20,7 +21,7 @@ export const Route = createFileRoute("/contact")({
 function ContactPage() {
   const links = [
     { label: "Email", value: site.email, href: `mailto:${site.email}` },
-    { label: "LinkedIn", value: "linkedin.com/in/sanjay-thambithurai", href: site.linkedin },
+    { label: "LinkedIn", value: "linkedin.com/in/sanjaythambithurai", href: site.linkedin },
     { label: "GitHub", value: site.github.replace("https://", ""), href: site.github },
   ];
   return (
@@ -32,7 +33,7 @@ function ContactPage() {
         Let's <em className="text-accent">talk.</em>
       </h1>
       <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-       I'm open to software engineering roles. If you're hiring, or just want to
+        I'm open to software engineering roles. If you're hiring, or just want to
         chat about a project, I'd love to hear from you.
       </p>
       <dl className="mt-14">
@@ -48,6 +49,7 @@ function ContactPage() {
               >
                 {link.value}
               </a>
+              {link.label === "Email" && <CopyEmail email={site.email} />}
             </dd>
           </div>
         ))}
