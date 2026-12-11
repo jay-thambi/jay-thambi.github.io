@@ -149,4 +149,13 @@
     padding-top: 0.35rem;
     color: var(--color-accent);
   }
+  /* Soft pulse for the "open to roles" dot */
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 color-mix(in oklch, var(--color-accent) 60%, transparent); }
+  100% { box-shadow: 0 0 0 6px transparent; }
+}
+
+@utility animate-pulse-dot {
+  animation: pulse-ring 2s ease-out infinite;
+}
 }

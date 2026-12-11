@@ -14,8 +14,7 @@ export function SiteHeader() {
         <div className="eyebrow flex items-center justify-between border-b py-3">
           <span className="hidden sm:inline">Portfolio</span>
           <span className="flex items-center gap-2">
-            <span className="inline-block size-1.5 rounded-full bg-accent" />
-            Open to software engineering roles
+<span className="inline-block size-1.5 rounded-full bg-accent animate-pulse-dot" />            Open to software engineering roles
           </span>
         </div>
         <div className="flex flex-col gap-4 border-b border-foreground py-6 sm:flex-row sm:items-end sm:justify-between">
