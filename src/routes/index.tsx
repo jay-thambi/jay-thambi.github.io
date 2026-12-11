@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { facts, highlights, projects, site, skills } from "@/lib/site";
 import { ProjectRow } from "@/components/ProjectRow";
+import { Reveal } from "@/components/Reveal";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -80,43 +81,51 @@ function Index() {
         </div>
       </section>
 
-      <section className="grid border-y border-foreground sm:grid-cols-3">
-        {highlights.map((h) => (
-          <div key={h.figure} className="border-b py-8 last:border-b-0 sm:border-b-0 sm:border-r sm:px-8 sm:first:pl-0 sm:last:border-r-0">
-            <p className="headline text-6xl sm:text-7xl">{h.figure}</p>
-            <p className="mt-3 max-w-[16rem] text-sm text-muted-foreground">{h.caption}</p>
-          </div>
-        ))}
-      </section>
+      <Reveal>
+        <section className="grid border-y border-foreground sm:grid-cols-3">
+          {highlights.map((h) => (
+            <div key={h.figure} className="border-b py-8 last:border-b-0 sm:border-b-0 sm:border-r sm:px-8 sm:first:pl-0 sm:last:border-r-0">
+              <p className="headline text-6xl sm:text-7xl">{h.figure}</p>
+              <p className="mt-3 max-w-[16rem] text-sm text-muted-foreground">{h.caption}</p>
+            </div>
+          ))}
+        </section>
+      </Reveal>
 
       <section className="pt-20">
         <SectionHead number="01" title="Selected projects" to="/projects" linkLabel="All projects" />
         {featured.map((project, i) => (
-          <ProjectRow key={project.slug} project={project} index={i} />
+          <Reveal key={project.slug}>
+            <ProjectRow project={project} index={i} />
+          </Reveal>
         ))}
       </section>
 
-      <section className="pt-20">
-        <SectionHead number="02" title="Toolbox" to="/resume" linkLabel="Full resume" />
-        <div className="grid border-t md:grid-cols-3">
-          {skills.slice(0, 3).map((s) => (
-            <div key={s.group} className="border-b py-6 md:border-b-0 md:border-r md:px-8 md:first:pl-0 md:last:border-r-0">
-              <h3 className="font-display text-2xl">{s.group}</h3>
-              <p className="eyebrow mt-3 leading-7 normal-case tracking-normal">{s.items.join(" · ")}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      <Reveal>
+        <section className="pt-20">
+          <SectionHead number="02" title="Toolbox" to="/resume" linkLabel="Full resume" />
+          <div className="grid border-t md:grid-cols-3">
+            {skills.slice(0, 3).map((s) => (
+              <div key={s.group} className="border-b py-6 md:border-b-0 md:border-r md:px-8 md:first:pl-0 md:last:border-r-0">
+                <h3 className="font-display text-2xl">{s.group}</h3>
+                <p className="eyebrow mt-3 leading-7 normal-case tracking-normal">{s.items.join(" · ")}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      </Reveal>
 
-      <section className="pt-24">
-        <p className="eyebrow">
-          <span className="text-accent">03</span> — Contact
-        </p>
-        <Link to="/contact" className="headline group mt-4 block text-6xl sm:text-8xl">
-          Let's <em className="text-accent">talk</em>{" "}
-          <span className="inline-block transition-transform group-hover:translate-x-3">→</span>
-        </Link>
-      </section>
+      <Reveal>
+        <section className="pt-24">
+          <p className="eyebrow">
+            <span className="text-accent">03</span> — Contact
+          </p>
+          <Link to="/contact" className="headline group mt-4 block text-6xl sm:text-8xl">
+            Let's <em className="text-accent">talk</em>{" "}
+            <span className="inline-block transition-transform group-hover:translate-x-3">→</span>
+          </Link>
+        </section>
+      </Reveal>
     </div>
   );
 }
