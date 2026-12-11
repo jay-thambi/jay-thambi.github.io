@@ -3,7 +3,7 @@ export const site = {
   name: "Sanjay Thambithurai",
   role: "Software Engineer",
   tagline:
-    "Software engineer and Concordia University graduate building full-stack web, mobile and AI-powered products. Open to full-time roles.",
+    "Software engineer and Concordia University graduate building full-stack web, mobile and AI-powered products. Open to software engineering roles.",
   location: "Montreal, QC",
   email: "ssthambithurai@gmail.com",
   github: "https://github.com/jay-thambi",
@@ -21,7 +21,7 @@ export const facts = [
   { label: "Based in", value: "Montreal, QC" },
   { label: "Degree", value: "B.Eng. Software Engineering, Concordia" },
   { label: "Focus", value: "Full-stack · Backend · Mobile · AI" },
-  { label: "Status", value: "Open to full-time roles" },
+  { label: "Status", value: "Open to SWE roles" },
 ];
 
 export type Project = {

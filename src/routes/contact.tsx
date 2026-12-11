@@ -32,7 +32,7 @@ function ContactPage() {
         Let's <em className="text-accent">talk.</em>
       </h1>
       <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-        I'm looking for a full-time software engineering role. If you're hiring, or just want to
+       I'm open to software engineering roles. If you're hiring, or just want to
         chat about a project, I'd love to hear from you.
       </p>
       <dl className="mt-14">
