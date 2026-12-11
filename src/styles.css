@@ -99,13 +99,17 @@
 }
 
 @utility link-quiet {
-  text-decoration: underline;
-  text-decoration-color: var(--color-border);
-  text-underline-offset: 0.3em;
-  transition: color 0.2s, text-decoration-color 0.2s;
+  text-decoration: none;
+  background-image: linear-gradient(var(--color-accent), var(--color-accent)),
+    linear-gradient(var(--color-border), var(--color-border));
+  background-size: 0% 1px, 100% 1px;
+  background-position: 0 100%, 0 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 0.15em;
+  transition: color 0.25s, background-size 0.35s ease;
   &:hover {
     color: var(--color-accent);
-    text-decoration-color: var(--color-accent);
+    background-size: 100% 1px, 100% 1px;
   }
 }
 
