@@ -170,4 +170,41 @@
   opacity: 1;
   transform: none;
 }
+/* Dark mode: follows the visitor's system setting */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: oklch(0.17 0.008 80);
+    --foreground: oklch(0.94 0.006 95);
+    --card: oklch(0.21 0.008 80);
+    --card-foreground: oklch(0.94 0.006 95);
+    --popover: oklch(0.21 0.008 80);
+    --popover-foreground: oklch(0.94 0.006 95);
+    --primary: oklch(0.94 0.006 95);
+    --primary-foreground: oklch(0.17 0.008 80);
+    --secondary: oklch(0.24 0.008 80);
+    --secondary-foreground: oklch(0.94 0.006 95);
+    --muted: oklch(0.24 0.008 80);
+    --muted-foreground: oklch(0.7 0.01 80);
+    --accent: oklch(0.74 0.11 155);
+    --accent-foreground: oklch(0.17 0.008 80);
+    --border: oklch(0.3 0.008 80);
+    --input: oklch(0.3 0.008 80);
+    --ring: oklch(0.74 0.11 155);
+  }
+}
+
+/* Respect visitors who turn off motion in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
 }
