@@ -13,7 +13,7 @@ export const site = {
 // Headline numbers taken from the O.A.K internship.
 export const highlights = [
   { figure: "780+", caption: "hours saved a year by automating inventory workflows in Python" },
-  { figure: "45%", caption: "fewer listing errors after automating product data" },
+  { figure: "99%", caption: "less time on VDMS data conversions: 11 people over 1–2 weeks, now one person in a few hours" },
   { figure: "30%", caption: "more sales through Shopify / StockX integrations and dynamic pricing" },
 ];
 
@@ -91,12 +91,15 @@ export const education = [
 
 export const experience = [
   {
-    company: "Reynolds and Reynolds",
-    title: "Software Support Technician",
+    company: "The Reynolds and Reynolds Company",
+    title: "Technical Support Engineer",
     period: "Oct 2025 — Present",
     notes: [
-      "Resolved software and hardware issues for dealerships across Quebec, Ontario and New Brunswick, covering PCs, printers, scanners, routers, antivirus, firewalls and more.",
-      "Diagnosed application-level issues with Reynolds & Reynolds Parts and Service software, assisting dealerships with parts inventory and service workflow queries.",
+      "Engineered an automated VDMS (Vehicle Data Management System) data-processing and conversion solution that turned a multi-person, weeks-long manual effort into a few hours of work for one person.",
+      "Diagnosed and resolved software, hardware and integration issues across applications, workstations, peripherals, printing and system configurations.",
+      "Led root-cause analysis on complex production issues, coordinating escalations across internal engineering, dealership IT and third-party vendors.",
+      "Built scripts and automation to streamline repetitive operational and data-processing workflows, reducing manual effort and turnaround time.",
+      "Created troubleshooting guides and resolution documentation that made fixes repeatable and improved team knowledge sharing.",
     ],
   },
   {
