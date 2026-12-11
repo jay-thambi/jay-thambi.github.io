@@ -7,7 +7,7 @@ export const site = {
   location: "Montreal, QC",
   email: "ssthambithurai@gmail.com",
   github: "https://github.com/jay-thambi",
-  linkedin: "https://www.linkedin.com/in/sanjay-thambithurai-874833204/",
+  linkedin: "https://www.linkedin.com/in/sanjaythambithurai/",
 };
 
 // Headline numbers taken from the O.A.K internship.
